@@ -2,13 +2,19 @@
 
 ```bash
 ├── classical
+│   └── Concerto en Ré Mineur, BWV 974_ II. Adagio (d'après le Concerto pour hautbois d'Alessandro Marcello, S.Z 799) [Arr. par Dimitri Naïditch] - Dimitri Naïditch_Gilles Naturel_Arthur Alard
 ├── everyday
+│   └── her - JVKE
 ├── favourite
 │   ├── Photograph - Cody Fry
 │   ├── Things You Said - Cody Fry_Abby Cates
-│   └── Underground - Cody Fry
+│   ├── This Right Here - Markéta Irglová
+│   ├── Underground - Cody Fry
+│   └── 烟雨烟雨 - ai.mini
 ├── instrumental
+│   └── Eutopia - Yooh
 ├── Sophie
+│   └── Can't Stop Love - Darin
 └── soundtrack
     ├── Can You Hear Me_ (Extended Version) - Jay Wadley
     ├── Satellite of love - GLAY
@@ -19,5 +25,5 @@
     ├── もののけ姫 ヴォーカル - 米良美一
     └── 媒介野 - 平沢進
 
-18 directories
+24 directories
 ```
